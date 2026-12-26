@@ -1,5 +1,9 @@
 # Crystal Vale — Open World Quest
 
+[![make.fun](https://make.fun/badge/best-open-world-game-20261224-0000.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000)
+[![rank](https://make.fun/badge/best-open-world-game-20261224-0000/tanheng1995729-cloud/crystal-vale/rank.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000)
+[![reward](https://make.fun/badge/best-open-world-game-20261224-0000/tanheng1995729-cloud/crystal-vale/reward.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000)
+
 A self-contained browser open-world game. No build step, no network requests:
 serve this folder statically and open `game/index.html`.
 
